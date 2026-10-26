@@ -1,0 +1,683 @@
+// Tout le texte du site est ici (italien + français).
+// Modifie librement : les composants lisent uniquement ce fichier.
+
+export const contact = {
+  email: 'laurainenegouegni2001@gmail.com',
+  phone: '+39 351 355 5097',
+  phoneHref: '+393513555097',
+  linkedin: 'https://www.linkedin.com/in/winnie-ngouegni-896645388',
+  tiktok: 'https://www.tiktok.com/@aec.viterbo',
+}
+
+// Liens des vidéos : colle ici les URL (TikTok, YouTube, Drive…).
+// Un bouton "Voir la vidéo" apparaît automatiquement quand l'URL n'est pas vide.
+export const videos = {
+  aecv: '',
+  office: '',
+  womenDay: '',
+  youthDay: '',
+  picnic: '',
+  picnicCom1: '',
+  picnicCom2: '',
+  lazioTeaser: '/videos/lazio-disco-teaser.mp4',
+  motherTongue: '',
+}
+
+const it = {
+  nav: {
+    links: [
+      { id: 'about', label: 'Chi sono' },
+      { id: 'diplomi', label: 'Diplomi' },
+      { id: 'esperienza', label: 'Esperienza' },
+      { id: 'eventi', label: 'Eventi' },
+      { id: 'contatti', label: 'Contatti' },
+    ],
+    cta: 'Scrivimi',
+    menu: 'Menu',
+    home: 'Torna all’inizio',
+  },
+  hero: {
+    greeting: 'Ciao ! Hello ! Bonjour !',
+    intro: 'Social media, contenuti, video ed eventi: comunico in tre lingue.',
+    cards: [
+      { lines: ['Mi trovo a', 'Viterbo, Italia'], alt: 'Ritratto di Lauraine Winnie Ngouegni' },
+      { lines: ['Sono', 'Lauraine Winnie Ngouegni'], alt: 'Secondo ritratto di Lauraine Winnie Ngouegni' },
+      { lines: ['Comunicazione', 'digitale'], alt: 'Una creazione di moda di Lauraine' },
+    ],
+  },
+  about: {
+    title: 'Chi sono',
+    lead: 'Ho conseguito due lauree: una in Economia Aziendale con specializzazione in Management e una in traduzione francese–italiano. Ho maturato esperienza pratica nella comunicazione digitale e nella promozione di attività associative come Responsabile della Comunicazione Digitale e delle attività culturali presso l’Associazione degli Studenti Camerunensi di Viterbo (AECV).',
+    more: 'Mi occupo dell’ideazione di contenuti per i social media, della realizzazione e del montaggio di video con CapCut Pro, della gestione del profilo TikTok, della promozione degli eventi e della comunicazione interna dell’associazione. Ho inoltre contribuito all’ideazione e all’organizzazione di iniziative culturali, sociali e sportive. Il mio percorso nel campo dello stilismo e della moda ha sviluppato ulteriormente la mia creatività e la mia sensibilità estetica.',
+  },
+  diplomas: {
+    title: 'Diplomi',
+    items: [
+      { title: 'Economia Aziendale', tags: ['Laurea', 'Specializzazione in Management'] },
+      { title: 'Traduzione francese–italiano', tags: ['Laurea'] },
+    ],
+  },
+  services: {
+    title: 'Cosa faccio',
+    items: [
+      { title: 'Social Media Management', tags: ['Ideazione di contenuti', 'Profilo TikTok', 'Instagram'] },
+      { title: 'Video Editing', tags: ['Riprese', 'Montaggio con CapCut Pro', 'Spot teaser'] },
+      { title: 'Comunicazione per eventi', tags: ['Promozione', 'Attestati', 'Comunicazione interna'] },
+      { title: 'Comunicazione interculturale', tags: ['Italiano · Inglese · Francese', 'Presentazioni in pubblico', 'Cultura camerunese'] },
+      { title: 'Creatività e moda', tags: ['Stilismo', 'Pittura', 'Logo e brochure'] },
+    ],
+  },
+  why: {
+    title: 'Perché lavorare con me',
+    items: [
+      { title: 'Due lauree, un solo sguardo', text: 'Economia aziendale e traduzione: comunico con metodo e con attenzione alla lingua di chi mi legge.' },
+      { title: 'Sguardo interculturale', text: 'Parlo italiano, francese e inglese. Porto la cultura camerunese a un pubblico italiano e li faccio incontrare.' },
+      { title: 'Dall’idea al video', text: 'Ideo, giro e monto con CapCut Pro, poi diffondo su TikTok, Instagram e nei gruppi WhatsApp.' },
+      { title: 'Occhio da stilista', text: 'Moda e pittura mi hanno insegnato il dettaglio visivo: lo ritrovi in ogni contenuto che realizzo.' },
+    ],
+  },
+  experience: {
+    title: 'Esperienza',
+    role: 'Responsabile della Comunicazione Digitale',
+    company: 'AECV · Associazione degli Studenti Camerunensi di Viterbo',
+    year: '2026',
+    bullets: [
+      'Creazione del logo e della brochure dell’associazione.',
+      'Ideazione e creazione di contenuti per i social media.',
+      'Realizzazione e montaggio di video.',
+      'Gestione del profilo TikTok dell’associazione.',
+      'Promozione delle attività e degli eventi associativi.',
+      'Comunicazione interna e diffusione delle informazioni ai membri.',
+    ],
+    videoAecv: 'Video di presentazione dell’associazione',
+    videoOffice: 'Video di presentazione dell’ufficio',
+    brochureAlt: 'Brochure dell’associazione, ideata e realizzata da me',
+    tiktokAlt: 'Il profilo TikTok dell’AECV che gestisco',
+    tiktokLink: 'Scopri i contenuti su TikTok',
+  },
+  numbers: {
+    title: 'In numeri',
+    items: [
+      { value: '2', label: 'Lauree' },
+      { value: '3', label: 'Lingue parlate' },
+      { value: '5', label: 'Iniziative organizzate o raccontate' },
+      { value: '5', label: 'Strumenti digitali' },
+    ],
+  },
+  process: {
+    title: 'Come lavoro',
+    stepLabel: 'Fase',
+    items: [
+      { title: 'Ideazione', text: 'Parto dall’obiettivo dell’evento o dell’associazione e penso contenuti adatti al pubblico.' },
+      { title: 'Riprese', text: 'Giro video e foto durante le giornate, oppure preparo uno spot teaser prima dell’evento.' },
+      { title: 'Montaggio', text: 'Monto con CapCut Pro e InShot e preparo le grafiche con Canva.' },
+      { title: 'Diffusione', text: 'Pubblico su TikTok e Instagram e informo i membri nei gruppi WhatsApp.' },
+    ],
+  },
+  events: {
+    title: 'Eventi e iniziative',
+    watch: 'Guarda il video',
+    items: [
+      {
+        tag: '8 marzo',
+        title: 'Giornata Internazionale della Donna',
+        text: 'Contributo all’ideazione e all’organizzazione di un evento partecipativo dedicato alle donne e alla parità di genere.',
+        bullets: [
+          'Ideazione di un’attività interattiva in cui gli uomini erano invitati a mettersi nei panni delle donne, anche attraverso la preparazione di piatti.',
+          'Ideazione di quiz sulla storia e sul ruolo delle donne nella società.',
+          'Organizzazione di dibattiti e momenti di confronto su tematiche femminili.',
+        ],
+        images: [
+          { id: 'p11', caption: 'Esempio di attestato ideato da me' },
+          { id: 'p12', caption: 'Esempio di attestato ideato da me' },
+          { id: 'p13', caption: 'Un membro premiato' },
+          { id: 'p14', caption: 'Gli uomini ai fornelli' },
+          { id: 'p15', caption: 'Nominata ambasciatrice della Giornata dei diritti delle donne' },
+        ],
+        videos: [{ key: 'womenDay', label: 'Video della giornata' }],
+      },
+      {
+        tag: '11 febbraio',
+        title: 'Giornata della Gioventù del Camerun',
+        text: 'Partecipazione all’organizzazione di attività sportive e ricreative in occasione della Festa della Gioventù del Camerun.',
+        bullets: [],
+        images: [
+          { id: 'p3', caption: 'Flyer della giornata sportiva' },
+          { id: 'p4', caption: 'La giornata sportiva' },
+          { id: 'p5', caption: 'La giornata sportiva' },
+        ],
+        videos: [{ key: 'youthDay', label: 'Video della giornata' }],
+      },
+      {
+        tag: '20 maggio',
+        title: 'Festa dell’Unità Nazionale del Camerun',
+        text: 'Partecipazione all’organizzazione di un picnic culturale volto a valorizzare la cultura camerunese e favorire la condivisione tra i partecipanti.',
+        bullets: [],
+        images: [
+          { id: 'p6', caption: 'Flyer del picnic culturale' },
+          { id: 'p7', caption: 'Il picnic culturale' },
+          { id: 'p8', caption: 'Il picnic culturale' },
+        ],
+        videos: [
+          { key: 'picnic', label: 'Video del picnic' },
+          { key: 'picnicCom1', label: 'Video di comunicazione del picnic' },
+          { key: 'picnicCom2', label: 'Video di comunicazione del picnic (2)' },
+        ],
+      },
+      {
+        tag: 'LAZIO DISCO',
+        title: 'Incontro nelle residenze universitarie di Viterbo',
+        text: 'Piccola campagna di comunicazione per un incontro con i responsabili di LAZIO DISCO, l’ente che assegna le borse di studio regionali nel Lazio, dedicato al nuovo bando e allo scambio tra studenti di culture diverse.',
+        bullets: [
+          'Co-organizzazione dell’evento con il presidente degli studenti e un altro studente.',
+          'Riprese e montaggio di uno spot teaser di annuncio.',
+          'Diffusione della comunicazione nei gruppi WhatsApp degli studenti.',
+        ],
+        images: [],
+        videos: [{ key: 'lazioTeaser', label: 'Teaser di annuncio girato e montato da me' }],
+      },
+      {
+        tag: 'Comunicazione interculturale',
+        title: 'Giornata Internazionale della Lingua Madre',
+        text: 'Partecipazione a un’iniziativa interculturale attraverso una presentazione in PowerPoint sul Camerun, rivolta a un pubblico italiano.',
+        bullets: [
+          'Preparazione dei contenuti e realizzazione della presentazione.',
+          'Valorizzazione della cultura camerunese.',
+          'Presentazione in pubblico in un contesto interculturale.',
+        ],
+        images: [
+          { id: 'p9', caption: 'Attestazione della mia partecipazione' },
+          { id: 'p10', caption: 'Io durante la giornata' },
+        ],
+        videos: [{ key: 'motherTongue', label: 'Video della giornata' }],
+      },
+    ],
+  },
+  creativity: {
+    title: 'Creatività e sensibilità estetica',
+    text: 'Il mio percorso nel campo dello stilismo e della moda mi ha permesso di sviluppare creatività, attenzione ai dettagli e sensibilità visiva. Queste competenze arricchiscono il mio approccio alla creazione di contenuti e alla comunicazione visiva.',
+    items: [
+      { id: 'fashion1', caption: 'Una mia creazione di moda' },
+      { id: 'fashion2', caption: 'Una mia creazione di moda' },
+      { id: 'fashion3', caption: 'Una mia creazione di moda' },
+      { id: 'fashion4', caption: 'Un mio dipinto' },
+      { id: 'fashion5', caption: 'Una mia creazione di moda' },
+    ],
+  },
+  skills: {
+    title: 'Competenze',
+    list: [
+      'Social Media Management',
+      'Content Creation',
+      'Video Editing',
+      'Comunicazione digitale',
+      'Promozione di eventi',
+      'Ideazione di attività ed eventi',
+      'Comunicazione interculturale',
+      'Creatività e sensibilità estetica',
+    ],
+    toolsTitle: 'Strumenti digitali',
+    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    langsTitle: 'Lingue',
+    langs: ['Italiano', 'Inglese', 'Francese'],
+  },
+  footer: {
+    headline: 'Lavoriamo insieme',
+    sub: 'Hai un evento o un profilo social da far conoscere? Scrivimi due righe.',
+    emailLabel: 'Email',
+    phoneLabel: 'Telefono',
+    linkedinLabel: 'LinkedIn',
+    linkedinText: 'Winnie Ngouegni',
+    form: {
+      name: 'Il tuo nome',
+      email: 'La tua email',
+      select: 'Di cosa hai bisogno?',
+      options: ['Gestione dei social', 'Video e montaggio', 'Comunicazione di un evento', 'Altro'],
+      message: 'Il tuo messaggio',
+      submit: 'Invia il messaggio',
+      hint: 'Si aprirà la tua app di posta con il messaggio già pronto.',
+    },
+    rights: '© 2026 Lauraine Winnie Ngouegni',
+    top: 'Torna su',
+  },
+}
+
+const fr = {
+  nav: {
+    links: [
+      { id: 'about', label: 'À propos' },
+      { id: 'diplomi', label: 'Diplômes' },
+      { id: 'esperienza', label: 'Expérience' },
+      { id: 'eventi', label: 'Événements' },
+      { id: 'contatti', label: 'Contact' },
+    ],
+    cta: 'Écrivez-moi',
+    menu: 'Menu',
+    home: 'Retour en haut',
+  },
+  hero: {
+    greeting: 'Ciao ! Hello ! Bonjour !',
+    intro: 'Réseaux sociaux, contenus, vidéo et événements : je communique en trois langues.',
+    cards: [
+      { lines: ['Je suis à', 'Viterbo, Italie'], alt: 'Portrait de Lauraine Winnie Ngouegni' },
+      { lines: ['Je suis', 'Lauraine Winnie Ngouegni'], alt: 'Second portrait de Lauraine Winnie Ngouegni' },
+      { lines: ['Communication', 'digitale'], alt: 'Une création de mode de Lauraine' },
+    ],
+  },
+  about: {
+    title: 'À propos',
+    lead: 'J’ai obtenu deux licences : l’une en Économie d’entreprise, spécialisation Management, l’autre en traduction français–italien. J’ai acquis une expérience concrète en communication digitale et en promotion d’activités associatives en tant que Responsable de la communication digitale et des activités culturelles de l’Association des étudiants camerounais de Viterbo (AECV).',
+    more: 'Je conçois des contenus pour les réseaux sociaux, je réalise et monte des vidéos avec CapCut Pro, je gère le profil TikTok, je promeus les événements et j’assure la communication interne de l’association. J’ai aussi contribué à la conception et à l’organisation d’initiatives culturelles, sociales et sportives. Mon parcours dans le stylisme et la mode a encore développé ma créativité et ma sensibilité esthétique.',
+  },
+  diplomas: {
+    title: 'Diplômes',
+    items: [
+      { title: 'Économie d’entreprise', tags: ['Licence', 'Spécialisation Management'] },
+      { title: 'Traduction français–italien', tags: ['Licence'] },
+    ],
+  },
+  services: {
+    title: 'Ce que je fais',
+    items: [
+      { title: 'Social Media Management', tags: ['Conception de contenus', 'Profil TikTok', 'Instagram'] },
+      { title: 'Montage vidéo', tags: ['Tournage', 'Montage avec CapCut Pro', 'Spots teaser'] },
+      { title: 'Communication d’événements', tags: ['Promotion', 'Attestations', 'Communication interne'] },
+      { title: 'Communication interculturelle', tags: ['Italien · Anglais · Français', 'Présentations en public', 'Culture camerounaise'] },
+      { title: 'Créativité et mode', tags: ['Stylisme', 'Peinture', 'Logo et brochure'] },
+    ],
+  },
+  why: {
+    title: 'Pourquoi travailler avec moi',
+    items: [
+      { title: 'Deux licences, un seul regard', text: 'Économie d’entreprise et traduction : je communique avec méthode et avec le souci de la langue de celles et ceux qui me lisent.' },
+      { title: 'Regard interculturel', text: 'Je parle italien, français et anglais. Je présente la culture camerounaise à un public italien et je fais se rencontrer les deux.' },
+      { title: 'De l’idée à la vidéo', text: 'Je conçois, je filme et je monte avec CapCut Pro, puis je diffuse sur TikTok, Instagram et dans les groupes WhatsApp.' },
+      { title: 'Un œil de styliste', text: 'La mode et la peinture m’ont appris le sens du détail visuel : on le retrouve dans chaque contenu que je réalise.' },
+    ],
+  },
+  experience: {
+    title: 'Expérience',
+    role: 'Responsable de la communication digitale',
+    company: 'AECV · Association des étudiants camerounais de Viterbo',
+    year: '2026',
+    bullets: [
+      'Création du logo et de la brochure de l’association.',
+      'Conception et création de contenus pour les réseaux sociaux.',
+      'Réalisation et montage de vidéos.',
+      'Gestion du profil TikTok de l’association.',
+      'Promotion des activités et des événements de l’association.',
+      'Communication interne et diffusion des informations aux membres.',
+    ],
+    videoAecv: 'Vidéo de présentation de l’association',
+    videoOffice: 'Vidéo de présentation du bureau',
+    brochureAlt: 'Brochure de l’association, conçue et réalisée par moi',
+    tiktokAlt: 'Le profil TikTok de l’AECV que je gère',
+    tiktokLink: 'Découvrir les contenus sur TikTok',
+  },
+  numbers: {
+    title: 'En chiffres',
+    items: [
+      { value: '2', label: 'Licences' },
+      { value: '3', label: 'Langues parlées' },
+      { value: '5', label: 'Initiatives organisées ou racontées' },
+      { value: '5', label: 'Outils numériques' },
+    ],
+  },
+  process: {
+    title: 'Ma façon de travailler',
+    stepLabel: 'Étape',
+    items: [
+      { title: 'Conception', text: 'Je pars de l’objectif de l’événement ou de l’association et je pense des contenus adaptés au public.' },
+      { title: 'Tournage', text: 'Je filme et je photographie pendant les journées, ou je prépare un spot teaser avant l’événement.' },
+      { title: 'Montage', text: 'Je monte avec CapCut Pro et InShot et je prépare les visuels avec Canva.' },
+      { title: 'Diffusion', text: 'Je publie sur TikTok et Instagram et j’informe les membres dans les groupes WhatsApp.' },
+    ],
+  },
+  events: {
+    title: 'Événements et initiatives',
+    watch: 'Voir la vidéo',
+    items: [
+      {
+        tag: '8 mars',
+        title: 'Journée internationale des droits des femmes',
+        text: 'Contribution à la conception et à l’organisation d’un événement participatif dédié aux femmes et à l’égalité des genres.',
+        bullets: [
+          'Conception d’une activité interactive où les hommes étaient invités à se mettre à la place des femmes, notamment en préparant des plats.',
+          'Conception de quiz sur l’histoire et le rôle des femmes dans la société.',
+          'Organisation de débats et de moments d’échange sur les thèmes féminins.',
+        ],
+        images: [
+          { id: 'p11', caption: 'Exemple d’attestation conçue par moi' },
+          { id: 'p12', caption: 'Exemple d’attestation conçue par moi' },
+          { id: 'p13', caption: 'Un membre récompensé' },
+          { id: 'p14', caption: 'Les hommes aux fourneaux' },
+          { id: 'p15', caption: 'Nommée ambassadrice de la Journée des droits des femmes' },
+        ],
+        videos: [{ key: 'womenDay', label: 'Vidéo de la journée' }],
+      },
+      {
+        tag: '11 février',
+        title: 'Fête de la jeunesse du Cameroun',
+        text: 'Participation à l’organisation d’activités sportives et récréatives à l’occasion de la Fête de la jeunesse du Cameroun.',
+        bullets: [],
+        images: [
+          { id: 'p3', caption: 'Flyer de la journée sportive' },
+          { id: 'p4', caption: 'La journée sportive' },
+          { id: 'p5', caption: 'La journée sportive' },
+        ],
+        videos: [{ key: 'youthDay', label: 'Vidéo de la journée' }],
+      },
+      {
+        tag: '20 mai',
+        title: 'Fête de l’Unité nationale du Cameroun',
+        text: 'Participation à l’organisation d’un pique-nique culturel pour valoriser la culture camerounaise et favoriser le partage entre les participants.',
+        bullets: [],
+        images: [
+          { id: 'p6', caption: 'Flyer du pique-nique culturel' },
+          { id: 'p7', caption: 'Le pique-nique culturel' },
+          { id: 'p8', caption: 'Le pique-nique culturel' },
+        ],
+        videos: [
+          { key: 'picnic', label: 'Vidéo du pique-nique' },
+          { key: 'picnicCom1', label: 'Vidéo de communication du pique-nique' },
+          { key: 'picnicCom2', label: 'Vidéo de communication du pique-nique (2)' },
+        ],
+      },
+      {
+        tag: 'LAZIO DISCO',
+        title: 'Rencontre dans les résidences universitaires de Viterbo',
+        text: 'Petite campagne de communication pour une rencontre avec les responsables de LAZIO DISCO, l’organisme qui attribue les bourses régionales dans le Latium, consacrée au nouvel appel et à l’échange entre étudiants de cultures différentes.',
+        bullets: [
+          'Co-organisation de l’événement avec le président des étudiants et un autre étudiant.',
+          'Tournage et montage d’un spot teaser d’annonce.',
+          'Diffusion de la communication dans les groupes WhatsApp des étudiants.',
+        ],
+        images: [],
+        videos: [{ key: 'lazioTeaser', label: 'Teaser d’annonce tourné et monté par moi' }],
+      },
+      {
+        tag: 'Communication interculturelle',
+        title: 'Journée internationale de la langue maternelle',
+        text: 'Participation à une initiative interculturelle avec une présentation PowerPoint sur le Cameroun, destinée à un public italien.',
+        bullets: [
+          'Préparation des contenus et réalisation de la présentation.',
+          'Valorisation de la culture camerounaise.',
+          'Présentation en public dans un contexte interculturel.',
+        ],
+        images: [
+          { id: 'p9', caption: 'Attestation de ma participation' },
+          { id: 'p10', caption: 'Moi pendant la journée' },
+        ],
+        videos: [{ key: 'motherTongue', label: 'Vidéo de la journée' }],
+      },
+    ],
+  },
+  creativity: {
+    title: 'Créativité et sensibilité esthétique',
+    text: 'Mon parcours dans le stylisme et la mode m’a permis de développer créativité, attention aux détails et sensibilité visuelle. Ces compétences enrichissent ma façon de créer des contenus et de communiquer visuellement.',
+    items: [
+      { id: 'fashion1', caption: 'Une de mes créations de mode' },
+      { id: 'fashion2', caption: 'Une de mes créations de mode' },
+      { id: 'fashion3', caption: 'Une de mes créations de mode' },
+      { id: 'fashion4', caption: 'Une de mes peintures' },
+      { id: 'fashion5', caption: 'Une de mes créations de mode' },
+    ],
+  },
+  skills: {
+    title: 'Compétences',
+    list: [
+      'Social Media Management',
+      'Création de contenus',
+      'Montage vidéo',
+      'Communication digitale',
+      'Promotion d’événements',
+      'Conception d’activités et d’événements',
+      'Communication interculturelle',
+      'Créativité et sensibilité esthétique',
+    ],
+    toolsTitle: 'Outils numériques',
+    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    langsTitle: 'Langues',
+    langs: ['Italien', 'Anglais', 'Français'],
+  },
+  footer: {
+    headline: 'Travaillons ensemble',
+    sub: 'Un événement ou un profil social à faire connaître ? Écrivez-moi deux lignes.',
+    emailLabel: 'E-mail',
+    phoneLabel: 'Téléphone',
+    linkedinLabel: 'LinkedIn',
+    linkedinText: 'Winnie Ngouegni',
+    form: {
+      name: 'Votre nom',
+      email: 'Votre e-mail',
+      select: 'De quoi avez-vous besoin ?',
+      options: ['Gestion des réseaux sociaux', 'Vidéo et montage', 'Communication d’un événement', 'Autre'],
+      message: 'Votre message',
+      submit: 'Envoyer le message',
+      hint: 'Votre application de messagerie s’ouvrira avec le message déjà prêt.',
+    },
+    rights: '© 2026 Lauraine Winnie Ngouegni',
+    top: 'Retour en haut',
+  },
+}
+
+const en = {
+  nav: {
+    links: [
+      { id: 'about', label: 'About' },
+      { id: 'diplomi', label: 'Degrees' },
+      { id: 'esperienza', label: 'Experience' },
+      { id: 'eventi', label: 'Events' },
+      { id: 'contatti', label: 'Contact' },
+    ],
+    cta: 'Write to me',
+    menu: 'Menu',
+    home: 'Back to top',
+  },
+  hero: {
+    greeting: 'Ciao ! Hello ! Bonjour !',
+    intro: 'Social media, content, video and events: I communicate in three languages.',
+    cards: [
+      { lines: ['I’m in', 'Viterbo, Italy'], alt: 'Portrait of Lauraine Winnie Ngouegni' },
+      { lines: ['I’m', 'Lauraine Winnie Ngouegni'], alt: 'Second portrait of Lauraine Winnie Ngouegni' },
+      { lines: ['Digital', 'communication'], alt: 'A fashion creation by Lauraine' },
+    ],
+  },
+  about: {
+    title: 'About me',
+    lead: 'I hold two degrees: one in Business Administration with a specialisation in Management, and one in French–Italian translation. I have hands-on experience in digital communication and in promoting association activities as Digital Communication and Cultural Activities Manager at the Association of Cameroonian Students of Viterbo (AECV).',
+    more: 'I come up with social media content, shoot and edit videos with CapCut Pro, manage the TikTok profile, promote events and handle the association’s internal communication. I have also helped design and organise cultural, social and sports initiatives. My background in fashion design has further developed my creativity and aesthetic sense.',
+  },
+  diplomas: {
+    title: 'Degrees',
+    items: [
+      { title: 'Business Administration', tags: ['Degree', 'Specialisation in Management'] },
+      { title: 'French–Italian translation', tags: ['Degree'] },
+    ],
+  },
+  services: {
+    title: 'What I do',
+    items: [
+      { title: 'Social Media Management', tags: ['Content ideas', 'TikTok profile', 'Instagram'] },
+      { title: 'Video Editing', tags: ['Filming', 'Editing with CapCut Pro', 'Teaser spots'] },
+      { title: 'Event communication', tags: ['Promotion', 'Certificates', 'Internal communication'] },
+      { title: 'Intercultural communication', tags: ['Italian · English · French', 'Public presentations', 'Cameroonian culture'] },
+      { title: 'Creativity and fashion', tags: ['Fashion design', 'Painting', 'Logo and brochure'] },
+    ],
+  },
+  why: {
+    title: 'Why work with me',
+    items: [
+      { title: 'Two degrees, one outlook', text: 'Business and translation: I communicate with method and care for the language of my readers.' },
+      { title: 'Intercultural outlook', text: 'I speak Italian, English and French. I introduce Cameroonian culture to an Italian audience and bring the two together.' },
+      { title: 'From idea to video', text: 'I plan, shoot and edit with CapCut Pro, then share on TikTok, Instagram and in WhatsApp groups.' },
+      { title: 'A designer’s eye', text: 'Fashion and painting taught me visual detail: you will find it in every piece of content I make.' },
+    ],
+  },
+  experience: {
+    title: 'Experience',
+    role: 'Digital Communication Manager',
+    company: 'AECV · Association of Cameroonian Students of Viterbo',
+    year: '2026',
+    bullets: [
+      'Creation of the association’s logo and brochure.',
+      'Ideas and creation of social media content.',
+      'Video production and editing.',
+      'Management of the association’s TikTok profile.',
+      'Promotion of the association’s activities and events.',
+      'Internal communication and sharing information with members.',
+    ],
+    videoAecv: 'Association presentation video',
+    videoOffice: 'Office presentation video',
+    brochureAlt: 'The association’s brochure, designed and made by me',
+    tiktokAlt: 'The AECV TikTok profile I manage',
+    tiktokLink: 'See the content on TikTok',
+  },
+  numbers: {
+    title: 'In numbers',
+    items: [
+      { value: '2', label: 'Degrees' },
+      { value: '3', label: 'Languages spoken' },
+      { value: '5', label: 'Initiatives organised or covered' },
+      { value: '5', label: 'Digital tools' },
+    ],
+  },
+  process: {
+    title: 'How I work',
+    stepLabel: 'Step',
+    items: [
+      { title: 'Ideas', text: 'I start from the goal of the event or association and plan content that suits the audience.' },
+      { title: 'Filming', text: 'I shoot video and photos during the events, or prepare a teaser spot beforehand.' },
+      { title: 'Editing', text: 'I edit with CapCut Pro and InShot and prepare visuals with Canva.' },
+      { title: 'Sharing', text: 'I publish on TikTok and Instagram and inform members in WhatsApp groups.' },
+    ],
+  },
+  events: {
+    title: 'Events and initiatives',
+    watch: 'Watch the video',
+    items: [
+      {
+        tag: '8 March',
+        title: 'International Women’s Day',
+        text: 'Contribution to the design and organisation of a participatory event dedicated to women and gender equality.',
+        bullets: [
+          'Designed an interactive activity where men were invited to put themselves in women’s shoes, including by preparing dishes.',
+          'Designed quizzes on the history and role of women in society.',
+          'Organised debates and discussions on women’s issues.',
+        ],
+        images: [
+          { id: 'p11', caption: 'Example of a certificate I designed' },
+          { id: 'p12', caption: 'Example of a certificate I designed' },
+          { id: 'p13', caption: 'A member receiving an award' },
+          { id: 'p14', caption: 'Men at the stove' },
+          { id: 'p15', caption: 'Named ambassador of Women’s Rights Day' },
+        ],
+        videos: [{ key: 'womenDay', label: 'Video of the day' }],
+      },
+      {
+        tag: '11 February',
+        title: 'Cameroon Youth Day',
+        text: 'Took part in organising sports and leisure activities for Cameroon’s Youth Day.',
+        bullets: [],
+        images: [
+          { id: 'p3', caption: 'Flyer for the sports day' },
+          { id: 'p4', caption: 'The sports day' },
+          { id: 'p5', caption: 'The sports day' },
+        ],
+        videos: [{ key: 'youthDay', label: 'Video of the day' }],
+      },
+      {
+        tag: '20 May',
+        title: 'Cameroon National Unity Day',
+        text: 'Took part in organising a cultural picnic to celebrate Cameroonian culture and encourage sharing between participants.',
+        bullets: [],
+        images: [
+          { id: 'p6', caption: 'Flyer for the cultural picnic' },
+          { id: 'p7', caption: 'The cultural picnic' },
+          { id: 'p8', caption: 'The cultural picnic' },
+        ],
+        videos: [
+          { key: 'picnic', label: 'Picnic video' },
+          { key: 'picnicCom1', label: 'Picnic promotion video' },
+          { key: 'picnicCom2', label: 'Picnic promotion video (2)' },
+        ],
+      },
+      {
+        tag: 'LAZIO DISCO',
+        title: 'Meeting in the Viterbo student residences',
+        text: 'A small communication campaign for a meeting with LAZIO DISCO, the body that awards regional scholarships in Lazio, about the new call for applications and exchange between students of different cultures.',
+        bullets: [
+          'Co-organised the event with the student president and another student.',
+          'Filmed and edited a teaser spot announcing the event.',
+          'Shared the communication in students’ WhatsApp groups.',
+        ],
+        images: [],
+        videos: [{ key: 'lazioTeaser', label: 'Announcement teaser filmed and edited by me' }],
+      },
+      {
+        tag: 'Intercultural communication',
+        title: 'International Mother Language Day',
+        text: 'Took part in an intercultural initiative with a PowerPoint presentation about Cameroon for an Italian audience.',
+        bullets: [
+          'Prepared the content and made the presentation.',
+          'Showcased Cameroonian culture.',
+          'Presented in public in an intercultural setting.',
+        ],
+        images: [
+          { id: 'p9', caption: 'Certificate of my participation' },
+          { id: 'p10', caption: 'Me during the day' },
+        ],
+        videos: [{ key: 'motherTongue', label: 'Video of the day' }],
+      },
+    ],
+  },
+  creativity: {
+    title: 'Creativity and aesthetic sense',
+    text: 'My background in fashion design helped me develop creativity, attention to detail and visual sensitivity. These skills enrich how I create content and communicate visually.',
+    items: [
+      { id: 'fashion1', caption: 'One of my fashion creations' },
+      { id: 'fashion2', caption: 'One of my fashion creations' },
+      { id: 'fashion3', caption: 'One of my fashion creations' },
+      { id: 'fashion4', caption: 'One of my paintings' },
+      { id: 'fashion5', caption: 'One of my fashion creations' },
+    ],
+  },
+  skills: {
+    title: 'Skills',
+    list: [
+      'Social Media Management',
+      'Content Creation',
+      'Video Editing',
+      'Digital communication',
+      'Event promotion',
+      'Designing activities and events',
+      'Intercultural communication',
+      'Creativity and aesthetic sense',
+    ],
+    toolsTitle: 'Digital tools',
+    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    langsTitle: 'Languages',
+    langs: ['Italian', 'English', 'French'],
+  },
+  footer: {
+    headline: 'Let’s work together',
+    sub: 'Have an event or a social profile to promote? Send me a few lines.',
+    emailLabel: 'Email',
+    phoneLabel: 'Phone',
+    linkedinLabel: 'LinkedIn',
+    linkedinText: 'Winnie Ngouegni',
+    form: {
+      name: 'Your name',
+      email: 'Your email',
+      select: 'What do you need?',
+      options: ['Social media management', 'Video and editing', 'Event communication', 'Other'],
+      message: 'Your message',
+      submit: 'Send the message',
+      hint: 'Your email app will open with the message ready to send.',
+    },
+    rights: '© 2026 Lauraine Winnie Ngouegni',
+    top: 'Back to top',
+  },
+}
+
+export const content = { it, fr, en }
