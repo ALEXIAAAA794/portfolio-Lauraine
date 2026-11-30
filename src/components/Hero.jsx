@@ -16,7 +16,7 @@ export default function Hero() {
           <h1 className="hero-title">
             <span className="rise" style={{ '--d': '250ms' }}>Lauraine Winnie</span>
             <span className="rise accent" style={{ '--d': '400ms' }}>Ngouegni</span>
-            <span className="hero-role rise" style={{ '--d': '480ms' }}>Brand/Event Manager</span>
+            <span className="hero-role rise" style={{ '--d': '480ms' }}>Digital Communication &amp; Project Management</span>
           </h1>
           <p className="hero-sub rise" style={{ '--d': '550ms' }}>{t.hero.intro}</p>
           <div className="hero-actions rise" style={{ '--d': '700ms' }}>

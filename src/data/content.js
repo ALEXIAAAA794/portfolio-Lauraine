@@ -47,14 +47,15 @@ const it = {
   },
   about: {
     title: 'Chi sono',
-    lead: 'Ho conseguito due lauree: una in Economia Aziendale con specializzazione in Management e una in traduzione francese–italiano. Ho maturato esperienza pratica nella comunicazione digitale e nella promozione di attività associative come Responsabile della Comunicazione Digitale e delle attività culturali presso l’Associazione degli Studenti Camerunensi di Viterbo (AECV).',
-    more: 'Mi occupo dell’ideazione di contenuti per i social media, della realizzazione e del montaggio di video con CapCut Pro, della gestione del profilo TikTok, della promozione degli eventi e della comunicazione interna dell’associazione. Ho inoltre contribuito all’ideazione e all’organizzazione di iniziative culturali, sociali e sportive. Il mio percorso nel campo dello stilismo e della moda ha sviluppato ulteriormente la mia creatività e la mia sensibilità estetica.',
+    lead: 'Ho conseguito due lauree, in Economia Aziendale con specializzazione in Management e in Traduzione francese–italiano, e sono oggi studentessa magistrale in Management per l’Innovazione del Business all’Università di Bergamo. Da novembre 2026 sono Social Media Manager di CAUD, un media culturale dedicato al Camerun e all’Africa.',
+    more: 'Da gennaio a settembre 2026 sono stata Responsabile della Comunicazione Digitale all’AECV, dove ho curato i social media, ideato contenuti, realizzato e montato video e promosso eventi. Ho inoltre maturato esperienza in project management, ricerche di mercato, neuromarketing e analisi dei dati con Jamovi. Il mio percorso nello stilismo e nella moda ha sviluppato creatività e attenzione ai dettagli visivi.',
   },
   diplomas: {
     title: 'Diplomi',
     items: [
       { title: 'Economia Aziendale', tags: ['Laurea', 'Specializzazione in Management'] },
       { title: 'Traduzione francese–italiano', tags: ['Laurea'] },
+      { title: 'Laurea Magistrale in Management per l’Innovazione del Business', tags: ['Università di Bergamo', 'In corso'] },
     ],
   },
   services: {
@@ -80,7 +81,7 @@ const it = {
     title: 'Esperienza',
     role: 'Responsabile della Comunicazione Digitale',
     company: 'AECV · Associazione degli Studenti Camerunensi di Viterbo',
-    year: '2026',
+    year: 'Gennaio – Settembre 2026',
     bullets: [
       'Creazione del logo e della brochure dell’associazione.',
       'Ideazione e creazione di contenuti per i social media.',
@@ -94,6 +95,18 @@ const it = {
     brochureAlt: 'Brochure dell’associazione, ideata e realizzata da me',
     tiktokAlt: 'Il profilo TikTok dell’AECV che gestisco',
     tiktokLink: 'Scopri i contenuti su TikTok',
+  },
+  caud: {
+    tag: 'CAUD · Novembre 2026',
+    title: 'Social Media Manager',
+    text: 'Gestione delle pagine social di CAUD, ideazione dei contenuti e contributo alla linea editoriale.',
+    bullets: ['Gestione delle pagine social', 'Ideazione dei contenuti', 'Promozione degli eventi', 'Contributo alla linea editoriale'],
+  },
+  university: {
+    tag: 'Università di Bergamo',
+    title: 'Progetti universitari',
+    text: 'Ricerca di mercato e neuromarketing con interviste e osservazione nei punti vendita, analisi statistica con Jamovi e start-up innovativa.',
+    bullets: ['Ricerca di mercato e neuromarketing', 'Interviste e osservazione nei punti vendita', 'Analisi statistica con Jamovi', 'Business plan, teaser e responsabile della ricerca di mercato'],
   },
   numbers: {
     title: 'In numeri',
@@ -194,8 +207,8 @@ const it = {
     ],
   },
   creativity: {
-    title: 'Creatività e sensibilità estetica',
-    text: 'Il mio percorso nel campo dello stilismo e della moda mi ha permesso di sviluppare creatività, attenzione ai dettagli e sensibilità visiva. Queste competenze arricchiscono il mio approccio alla creazione di contenuti e alla comunicazione visiva.',
+    title: 'Creatività e moda',
+    text: 'Tesi di laurea: “Strategie organizzative delle imprese artigiane nel settore della moda”. Il mio percorso nello stilismo e nella moda mi ha permesso di sviluppare creatività, attenzione ai dettagli e sensibilità visiva.',
     items: [
       { id: 'fashion1', caption: 'Una mia creazione di moda' },
       { id: 'fashion2', caption: 'Una mia creazione di moda' },
@@ -208,6 +221,9 @@ const it = {
     title: 'Competenze',
     list: [
       'Social Media Management',
+      'Project Management',
+      'Ricerche di mercato',
+      'Analisi dei dati',
       'Content Creation',
       'Video Editing',
       'Comunicazione digitale',
@@ -217,13 +233,14 @@ const it = {
       'Creatività e sensibilità estetica',
     ],
     toolsTitle: 'Strumenti digitali',
-    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    tools: ['Jamovi', 'Pacchetto Office', 'Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
     langsTitle: 'Lingue',
     langs: ['Italiano', 'Inglese', 'Francese'],
   },
   footer: {
     headline: 'Lavoriamo insieme',
     sub: 'Hai un evento o un profilo social da far conoscere? Scrivimi due righe.',
+    downloadCv: 'Scarica il CV',
     emailLabel: 'Email',
     phoneLabel: 'Telefono',
     linkedinLabel: 'LinkedIn',
@@ -266,14 +283,15 @@ const fr = {
   },
   about: {
     title: 'À propos',
-    lead: 'J’ai obtenu deux licences : l’une en Économie d’entreprise, spécialisation Management, l’autre en traduction français–italien. J’ai acquis une expérience concrète en communication digitale et en promotion d’activités associatives en tant que Responsable de la communication digitale et des activités culturelles de l’Association des étudiants camerounais de Viterbo (AECV).',
-    more: 'Je conçois des contenus pour les réseaux sociaux, je réalise et monte des vidéos avec CapCut Pro, je gère le profil TikTok, je promeus les événements et j’assure la communication interne de l’association. J’ai aussi contribué à la conception et à l’organisation d’initiatives culturelles, sociales et sportives. Mon parcours dans le stylisme et la mode a encore développé ma créativité et ma sensibilité esthétique.',
+    lead: 'J’ai obtenu deux licences, en Économie d’entreprise avec spécialisation en Management et en traduction français–italien, et je suis actuellement étudiante en master Management pour l’Innovation du Business à l’Université de Bergame. Depuis novembre 2026, je suis Social Media Manager de CAUD, un média culturel dédié au Cameroun et à l’Afrique.',
+    more: 'De janvier à septembre 2026, j’ai été Responsable de la Communication Digitale à l’AECV, où j’ai géré les réseaux sociaux, créé des contenus, réalisé et monté des vidéos et promu des événements. J’ai aussi acquis une expérience en gestion de projet, études de marché, neuromarketing et analyse de données avec Jamovi. Mon parcours en stylisme et mode a développé ma créativité et mon sens du détail visuel.',
   },
   diplomas: {
     title: 'Diplômes',
     items: [
       { title: 'Économie d’entreprise', tags: ['Licence', 'Spécialisation Management'] },
       { title: 'Traduction français–italien', tags: ['Licence'] },
+      { title: 'Master en Management pour l’Innovation du Business', tags: ['Université de Bergame', 'En cours'] },
     ],
   },
   services: {
@@ -299,7 +317,7 @@ const fr = {
     title: 'Expérience',
     role: 'Responsable de la communication digitale',
     company: 'AECV · Association des étudiants camerounais de Viterbo',
-    year: '2026',
+    year: 'Janvier – Septembre 2026',
     bullets: [
       'Création du logo et de la brochure de l’association.',
       'Conception et création de contenus pour les réseaux sociaux.',
@@ -313,6 +331,18 @@ const fr = {
     brochureAlt: 'Brochure de l’association, conçue et réalisée par moi',
     tiktokAlt: 'Le profil TikTok de l’AECV que je gère',
     tiktokLink: 'Découvrir les contenus sur TikTok',
+  },
+  caud: {
+    tag: 'CAUD · Novembre 2026',
+    title: 'Social Media Manager',
+    text: 'Gestion des pages sociales de CAUD, conception des contenus et contribution à la ligne éditoriale.',
+    bullets: ['Gestion des pages sociales', 'Conception des contenus', 'Promotion des événements', 'Contribution à la ligne éditoriale'],
+  },
+  university: {
+    tag: 'Université de Bergame',
+    title: 'Projets universitaires',
+    text: 'Étude de marché et neuromarketing avec entretiens et observation en points de vente, analyse statistique avec Jamovi et création de start-up.',
+    bullets: ['Étude de marché et neuromarketing', 'Entretiens et observation en points de vente', 'Analyse statistique avec Jamovi', 'Business plan, teaser et responsable de l’étude de marché'],
   },
   numbers: {
     title: 'En chiffres',
@@ -413,8 +443,8 @@ const fr = {
     ],
   },
   creativity: {
-    title: 'Créativité et sensibilité esthétique',
-    text: 'Mon parcours dans le stylisme et la mode m’a permis de développer créativité, attention aux détails et sensibilité visuelle. Ces compétences enrichissent ma façon de créer des contenus et de communiquer visuellement.',
+    title: 'Créativité et mode',
+    text: 'Thèse : « Stratégies organisationnelles des entreprises artisanales dans le secteur de la mode ». Mon parcours en stylisme et mode a développé ma créativité, mon attention aux détails et ma sensibilité visuelle.',
     items: [
       { id: 'fashion1', caption: 'Une de mes créations de mode' },
       { id: 'fashion2', caption: 'Une de mes créations de mode' },
@@ -427,6 +457,9 @@ const fr = {
     title: 'Compétences',
     list: [
       'Social Media Management',
+      'Gestion de projet',
+      'Études de marché',
+      'Analyse de données',
       'Création de contenus',
       'Montage vidéo',
       'Communication digitale',
@@ -436,13 +469,14 @@ const fr = {
       'Créativité et sensibilité esthétique',
     ],
     toolsTitle: 'Outils numériques',
-    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    tools: ['Jamovi', 'Pack Office', 'Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
     langsTitle: 'Langues',
     langs: ['Italien', 'Anglais', 'Français'],
   },
   footer: {
     headline: 'Travaillons ensemble',
     sub: 'Un événement ou un profil social à faire connaître ? Écrivez-moi deux lignes.',
+    downloadCv: 'Télécharger mon CV',
     emailLabel: 'E-mail',
     phoneLabel: 'Téléphone',
     linkedinLabel: 'LinkedIn',
@@ -485,14 +519,15 @@ const en = {
   },
   about: {
     title: 'About me',
-    lead: 'I hold two degrees: one in Business Administration with a specialisation in Management, and one in French–Italian translation. I have hands-on experience in digital communication and in promoting association activities as Digital Communication and Cultural Activities Manager at the Association of Cameroonian Students of Viterbo (AECV).',
-    more: 'I come up with social media content, shoot and edit videos with CapCut Pro, manage the TikTok profile, promote events and handle the association’s internal communication. I have also helped design and organise cultural, social and sports initiatives. My background in fashion design has further developed my creativity and aesthetic sense.',
+    lead: 'I hold two degrees, in Business Administration with a specialisation in Management and in French–Italian translation, and I am currently a master’s student in Management for Business Innovation at the University of Bergamo. Since November 2026, I have been Social Media Manager at CAUD, a cultural media platform dedicated to Cameroon and Africa.',
+    more: 'From January to September 2026, I worked as Digital Communication Manager at AECV, creating social content, producing and editing videos and promoting events. I also gained experience in project management, market research, neuromarketing and data analysis with Jamovi. My fashion design background has strengthened my creativity and visual attention to detail.',
   },
   diplomas: {
     title: 'Degrees',
     items: [
       { title: 'Business Administration', tags: ['Degree', 'Specialisation in Management'] },
       { title: 'French–Italian translation', tags: ['Degree'] },
+      { title: 'Master’s in Management for Business Innovation', tags: ['University of Bergamo', 'In progress'] },
     ],
   },
   services: {
@@ -518,7 +553,7 @@ const en = {
     title: 'Experience',
     role: 'Digital Communication Manager',
     company: 'AECV · Association of Cameroonian Students of Viterbo',
-    year: '2026',
+    year: 'January – September 2026',
     bullets: [
       'Creation of the association’s logo and brochure.',
       'Ideas and creation of social media content.',
@@ -532,6 +567,18 @@ const en = {
     brochureAlt: 'The association’s brochure, designed and made by me',
     tiktokAlt: 'The AECV TikTok profile I manage',
     tiktokLink: 'See the content on TikTok',
+  },
+  caud: {
+    tag: 'CAUD · November 2026',
+    title: 'Social Media Manager',
+    text: 'Management of CAUD’s social pages, content creation and contribution to the editorial strategy.',
+    bullets: ['Management of social pages', 'Content creation', 'Event promotion', 'Contribution to editorial strategy'],
+  },
+  university: {
+    tag: 'University of Bergamo',
+    title: 'University projects',
+    text: 'Market research and neuromarketing through interviews and in-store observation, statistical analysis with Jamovi and an innovative start-up project.',
+    bullets: ['Market research and neuromarketing', 'Interviews and in-store observation', 'Statistical analysis with Jamovi', 'Business plan, teaser and market research lead'],
   },
   numbers: {
     title: 'In numbers',
@@ -632,8 +679,8 @@ const en = {
     ],
   },
   creativity: {
-    title: 'Creativity and aesthetic sense',
-    text: 'My background in fashion design helped me develop creativity, attention to detail and visual sensitivity. These skills enrich how I create content and communicate visually.',
+    title: 'Creativity and fashion',
+    text: 'Thesis: “Organisational strategies of artisan businesses in the fashion sector”. My fashion design background has developed my creativity, attention to detail and visual sensitivity.',
     items: [
       { id: 'fashion1', caption: 'One of my fashion creations' },
       { id: 'fashion2', caption: 'One of my fashion creations' },
@@ -646,6 +693,9 @@ const en = {
     title: 'Skills',
     list: [
       'Social Media Management',
+      'Project Management',
+      'Market Research',
+      'Data Analysis',
       'Content Creation',
       'Video Editing',
       'Digital communication',
@@ -655,13 +705,14 @@ const en = {
       'Creativity and aesthetic sense',
     ],
     toolsTitle: 'Digital tools',
-    tools: ['Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
+    tools: ['Jamovi', 'Microsoft Office', 'Canva', 'CapCut Pro', 'InShot', 'TikTok', 'Instagram'],
     langsTitle: 'Languages',
     langs: ['Italian', 'English', 'French'],
   },
   footer: {
     headline: 'Let’s work together',
     sub: 'Have an event or a social profile to promote? Send me a few lines.',
+    downloadCv: 'Download my CV',
     emailLabel: 'Email',
     phoneLabel: 'Phone',
     linkedinLabel: 'LinkedIn',

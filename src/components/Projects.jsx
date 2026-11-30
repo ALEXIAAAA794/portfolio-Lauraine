@@ -13,6 +13,17 @@ function buildProjects(t, u) {
   const list = []
 
   list.push({
+    key: 'caud',
+    tag: t.caud.tag,
+    title: t.caud.title,
+    text: t.caud.text,
+    bullets: t.caud.bullets,
+    pills: ['Social Media', 'Contenuti', 'Eventi'],
+    images: [],
+    links: [],
+  })
+
+  list.push({
     key: 'aecv',
     tag: `AECV · ${e.year}`,
     title: e.role,
@@ -30,6 +41,17 @@ function buildProjects(t, u) {
       ]),
       { href: contact.tiktok, label: e.tiktokLink },
     ],
+  })
+
+  list.push({
+    key: 'university',
+    tag: t.university.tag,
+    title: t.university.title,
+    text: t.university.text,
+    bullets: t.university.bullets,
+    pills: ['Project Management', 'Neuromarketing', 'Jamovi'],
+    images: [],
+    links: [],
   })
 
   t.events.items.forEach((ev, i) => {

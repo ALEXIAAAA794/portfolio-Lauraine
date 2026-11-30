@@ -36,6 +36,9 @@ export default function Contact() {
                 </li>
               ))}
             </ul>
+            <a className="pill pill-solid" href="/cv-lauraine-winnie-ngouegni.pdf" download>
+              {t.footer.downloadCv}
+            </a>
           </Reveal>
           <Reveal delay={120} className="contact-portrait-wrap">
             <Img id="portrait2" alt={t.hero.cards[1].alt} className="contact-portrait" />
